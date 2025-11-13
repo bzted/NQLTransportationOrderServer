@@ -1,0 +1,9 @@
+server:
+  port: 8090
+
+nlq:
+  mode: mock           # mock | real
+  model: gpt-4o-mini
+
+tom:
+  baseUrl: http://localhost:8080
